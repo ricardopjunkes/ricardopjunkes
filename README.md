@@ -3,7 +3,7 @@
 
  Eu sou o Ricardo Prazeres Junkes, tenho 18 anos e sou nascido em São José, porém moro em Florianopolis. Concluí o ensino médio no Colegio Cruze e Sousa, atualmente estou cursando Análise e Desenvolvimento de Sistemas na UNICESUSC. Eu amo computação desde pequeno e sempre tento trazer meus amigos para esse mundo comigo.
 
- ### 🤖 Linguagens e Tecnologias
+ ### 🤖 Linguagens mais utilizadas
 
 <img 
     align="left" 
@@ -53,6 +53,18 @@
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
 />
+
+<br/>
+<br/>
+
+### 🎯 Objetivos
+- Aprimorar conhecimentos em Desenvolvimento Web
+- Aprender React e React Native
+- Desenvolver projetos completos Full Stack
+- Contribuir para projetos Open Source
+- Aprender cada vez mais JavaScipt e Python
+- Conseguir minha primeira oportunidade na área de tecnologia
+- Aprimorar minhas habilidades em programação
 
 <br/>
 <br/>
