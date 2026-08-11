@@ -69,6 +69,3 @@
 <br/>
 <br/>
 
-### 📊 Estatísticas
-
-![GitHub Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=ricardopjunkes&show_icons=true&theme=dark)
